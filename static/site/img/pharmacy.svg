@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Medical store counter with shelves of medicines">
+<rect width="480" height="360" rx="28" fill="#FFF7ED"/>
+<rect x="36" y="40" width="408" height="190" rx="14" fill="#fff" stroke="#FDBA74" stroke-width="3"/>
+<path d="M36 104h408M36 168h408" stroke="#FDBA74" stroke-width="3"/>
+<g><rect x="58" y="66" width="34" height="38" rx="4" fill="#0F766E"/><rect x="98" y="58" width="26" height="46" rx="4" fill="#6D28D9"/><rect x="130" y="72" width="40" height="32" rx="4" fill="#F97316"/>
+<rect x="176" y="62" width="22" height="42" rx="8" fill="#fff" stroke="#0F766E" stroke-width="3"/><rect x="204" y="70" width="36" height="34" rx="4" fill="#2563EB"/>
+<rect x="274" y="62" width="30" height="42" rx="4" fill="#14B8A6"/><rect x="310" y="74" width="44" height="30" rx="4" fill="#DB2777"/><rect x="360" y="60" width="24" height="44" rx="9" fill="#fff" stroke="#6D28D9" stroke-width="3"/><rect x="390" y="68" width="34" height="36" rx="4" fill="#F59E0B"/></g>
+<g><rect x="58" y="128" width="44" height="40" rx="4" fill="#2563EB"/><rect x="108" y="124" width="24" height="44" rx="9" fill="#fff" stroke="#F97316" stroke-width="3"/><rect x="138" y="134" width="40" height="34" rx="4" fill="#0F766E"/>
+<rect x="184" y="126" width="30" height="42" rx="4" fill="#F59E0B"/><rect x="246" y="132" width="44" height="36" rx="4" fill="#6D28D9"/><rect x="296" y="122" width="26" height="46" rx="4" fill="#14B8A6"/><rect x="328" y="130" width="40" height="38" rx="4" fill="#DB2777"/><rect x="374" y="126" width="50" height="42" rx="4" fill="#0F766E"/></g>
+<!-- cross sign -->
+<g transform="translate(240 202)"><circle r="20" fill="#16A34A"/><path d="M0-10v20M-10 0h20" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g>
+<!-- counter -->
+<rect x="20" y="250" width="440" height="88" rx="14" fill="#F97316"/>
+<rect x="20" y="242" width="440" height="20" rx="8" fill="#C2410C"/>
+<!-- prescription & bag -->
+<rect x="92" y="200" width="70" height="46" rx="6" fill="#fff" stroke="#C2410C" stroke-width="3" transform="rotate(-8 127 223)"/>
+<path d="M104 214h30M104 226h40" stroke="#FDBA74" stroke-width="4" stroke-linecap="round" transform="rotate(-8 127 223)"/>
+<text x="102" y="244" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#C2410C" transform="rotate(-8 127 223)">Rx</text>
+<path d="M314 246l8-52h64l8 52z" fill="#fff" stroke="#C2410C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M338 194c0-20 32-20 32 0" fill="none" stroke="#C2410C" stroke-width="4"/>
+<path d="M354 212v20M344 222h20" stroke="#16A34A" stroke-width="6" stroke-linecap="round"/>
+</svg>

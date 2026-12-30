@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="A phlebotomist with a sample kit at a patient's front door">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0F2F1"/><stop offset="1" stop-color="#F0FDFA"/></linearGradient></defs>
+<rect width="480" height="360" rx="28" fill="url(#sky)"/>
+<circle cx="404" cy="72" r="30" fill="#FDE68A"/>
+<rect x="0" y="300" width="480" height="60" fill="#CCFBF1"/>
+<path d="M0 300h480" stroke="#99F6E4" stroke-width="3"/>
+<!-- house -->
+<path d="M44 150 150 78l106 72v150H44z" fill="#fff" stroke="#0F766E" stroke-width="3" stroke-linejoin="round"/>
+<path d="M30 156 150 70l120 86" fill="none" stroke="#0F766E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="122" y="190" width="58" height="110" rx="6" fill="#6D28D9"/>
+<circle cx="168" cy="248" r="4" fill="#FDE68A"/>
+<rect x="64" y="182" width="42" height="40" rx="5" fill="#BAE6FD" stroke="#0F766E" stroke-width="3"/>
+<path d="M85 182v40M64 202h42" stroke="#0F766E" stroke-width="3"/>
+<rect x="198" y="182" width="42" height="40" rx="5" fill="#BAE6FD" stroke="#0F766E" stroke-width="3"/>
+<path d="M219 182v40M198 202h42" stroke="#0F766E" stroke-width="3"/>
+<rect x="118" y="296" width="66" height="8" rx="3" fill="#0F766E"/>
+<!-- patient in doorway -->
+<circle cx="151" cy="214" r="12" fill="#8D5A3B"/>
+<path d="M139 210c2-12 22-13 24 0" fill="#1F2937"/>
+<path d="M134 296v-44c0-12 8-20 17-20s17 8 17 20v44z" fill="#F59E0B"/>
+<!-- phlebotomist -->
+<circle cx="318" cy="168" r="20" fill="#A16207"/>
+<path d="M298 162c0-18 40-20 40 0-6-6-12-8-20-8s-14 2-20 8z" fill="#111827"/>
+<path d="M310 176h16" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".0"/>
+<rect x="306" y="176" width="24" height="12" rx="5" fill="#E0F2FE"/>
+<path d="M288 300v-82c0-18 13-30 30-30s30 12 30 30v82z" fill="#fff" stroke="#0F766E" stroke-width="3"/>
+<path d="M318 192v50" stroke="#14B8A6" stroke-width="3"/>
+<path d="M300 300v-30M336 300v-30" stroke="#0F766E" stroke-width="3"/>
+<circle cx="306" cy="214" r="5" fill="none" stroke="#6D28D9" stroke-width="3"/>
+<path d="M306 219c0 14 10 16 10 26" fill="none" stroke="#6D28D9" stroke-width="3"/>
+<!-- kit -->
+<rect x="346" y="244" width="66" height="50" rx="8" fill="#0F766E"/>
+<rect x="366" y="234" width="26" height="14" rx="4" fill="none" stroke="#0F766E" stroke-width="5"/>
+<path d="M379 256v26M366 269h26" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<path d="M346 250l-8-18" stroke="#fff" stroke-width="0"/>
+<!-- tubes -->
+<g transform="translate(398 112)"><rect width="56" height="80" rx="12" fill="#fff" stroke="#99F6E4" stroke-width="3"/>
+<rect x="10" y="14" width="9" height="52" rx="4.5" fill="#C4404D"/><rect x="10" y="10" width="9" height="10" rx="2" fill="#8C78C9"/>
+<rect x="24" y="14" width="9" height="52" rx="4.5" fill="#C4404D"/><rect x="24" y="10" width="9" height="10" rx="2" fill="#E2B53E"/>
+<rect x="38" y="14" width="9" height="52" rx="4.5" fill="#C4404D"/><rect x="38" y="10" width="9" height="10" rx="2" fill="#9CA3AF"/></g>
+</svg>

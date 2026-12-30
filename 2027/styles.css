@@ -1510,3 +1510,24 @@ html:lang(mr) .btn, html:lang(mr) .chip, html:lang(mr) .nav-desk a { letter-spac
 html:lang(mr) .brand-sub, html:lang(mr) .site-footer h2 { text-transform: none; letter-spacing: 0; }
 html:lang(mr) .js .hero h1 .w { padding-bottom: .08em; }
 .lang-note { margin-top: .75rem; padding: .6rem .9rem; border-radius: 12px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); color: #e2e8f0; font-size: .95rem; }
+
+/* ---------- illustrations ---------- */
+.art { margin: 0; }
+.art img { display: block; width: 100%; height: auto; border-radius: 24px; }
+.page-head.has-art .wrap { grid-template-columns: 1fr; align-items: center; }
+.page-head.has-art .art { max-width: 420px; }
+.page-head.has-art .art img { box-shadow: 0 24px 60px -30px rgba(0,0,0,.6); }
+@media (min-width: 900px) { .page-head.has-art .wrap { grid-template-columns: 1.25fr .75fr; gap: 3rem; } .page-head.has-art .art { justify-self: end; } }
+@media (max-width: 899px) { .page-head.has-art .art { max-width: 300px; } }
+.art-cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.art-card { display: grid; background: #fff; border: 1px solid var(--line); border-radius: 24px; overflow: hidden; text-decoration: none; color: var(--ink); box-shadow: var(--shadow-1); transition: box-shadow var(--duration-fast) var(--ease-smooth-out), transform var(--duration-fast) var(--ease-smooth-out); }
+.art-card img { width: 100%; height: auto; display: block; border-radius: 0; }
+.art-card span { display: grid; gap: .2rem; padding: 1rem 1.15rem 1.2rem; }
+.art-card b { font-family: var(--f-display); font-size: 1.15rem; }
+.art-card small { color: var(--muted); font-size: .95rem; }
+.art-card:hover { box-shadow: var(--shadow-2); transform: translateY(-3px); color: var(--ink); }
+.faq-art { display: grid; gap: 2rem; align-items: start; max-width: 1100px; }
+.faq-fig { max-width: 340px; }
+@media (min-width: 900px) { .faq-art { grid-template-columns: .8fr 1.2fr; } .faq-fig { position: sticky; top: 96px; max-width: none; } }
+@media (max-width: 899px) { .faq-fig { display: none; } }
+html:lang(mr) .art-card b { font-family: "Mukta", var(--f-display); }

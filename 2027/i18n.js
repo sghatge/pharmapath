@@ -194,6 +194,12 @@
     "Need a medicine today?": "आजच औषध हवे आहे?",
     "Send the prescription or the medicine name and we reply with availability.": "प्रिस्क्रिप्शन किंवा औषधाचे नाव पाठवा, आम्ही उपलब्धता कळवू.",
     "Send prescription on WhatsApp": "प्रिस्क्रिप्शन WhatsApp वर पाठवा",
+    "Everything under one roof": "सर्व सेवा एकाच ठिकाणी",
+    "Home sample collection": "घरून नमुना संकलन",
+    "A trained phlebotomist comes to your door.": "प्रशिक्षित कर्मचारी तुमच्या दारी येतात.",
+    "Lab tests": "लॅब तपासण्या",
+    "Every report checked by our pathologist.": "प्रत्येक रिपोर्ट आमचे पॅथॉलॉजिस्ट तपासतात.",
+    "Medicines with home delivery nearby.": "जवळच्या भागात औषधे घरपोच.",
     "Terms and conditions": "अटी व शर्ती"
   };
 
